@@ -1,0 +1,16 @@
+  [
+
+    {"id": 1, "name": "Apple",  "price": 9.8, "category": "Fruit", "img": "../assets/images/image-1-apple.jpg" },
+    {"id": 2, "name": "orange 1kg", "price": 7.00, "category": "Fruit", "img": "../assets/images/orange.jpeg" },
+    {"id": 3, "name": "Strowpery 1kg", "price": 18.30, "category": "Fruit", "img": "../assets/images/image-4-Strowpery.jpg" },
+    {"id": 4, "name": "Papaya 1kg",  "price": 6.00, "category": "Fruit", "img": "../assets/images/image-3-Papaya.jpg" },
+    {"id": 5, "name": "Pineapple 1kg", "price": 12.40, "category": "Fruit", "img": "../assets/images/pineapple.jpeg" },
+    {"id": 6, "name": "Mango 1kg", "price": 7.20, "category": "Fruit", "img": "../assets/images/mango.jpeg" },
+
+    {"id": 7, "name": "Tomato 1kg",   "price":  2.90, "category": "Vegetable",  "img": "../assets/images/image-5-Tomato.jpg" },
+    {"id": 8, "name": "spinach 1kg", "price":  3.10, "category": "Vegetable",  "img": "../assets/images/spinach.jpeg" },
+    {"id": 9, "name": "bell papper 1kg",   "price":  4.10, "category": "Vegetable",  "img": "../assets/images/bell papper.jpeg" },
+    {"id": 10,"name": "broccoli 1kg",  "price":  1.10, "category": "Vegetable",  "img": "../assets/images/broccoli.jpeg" },
+    {"id": 11,"name": "0nion 1kg",  "price":  0.75, "category": "Vegetable",  "img": "../assets/images/onion.jpeg" },
+    {"id": 12,"name": "potatoes 1kg",   "price":  1.80, "category": "Vegetable",  "img": "../assets/images/potatoes.jpeg" }
+]
